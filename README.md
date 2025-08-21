@@ -71,7 +71,7 @@ These dashboards enable managers to:
 
 ---
 
-## 📷 Dashboards Preview  
+## Dashboards Preview  
   
 
 | Tool      | Dashboard Example |
